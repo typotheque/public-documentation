@@ -16,7 +16,7 @@ For the command’s documentation:
 fonttools subset --help
 ```
 
-An excerpt of the options about character set subsetting:
+An excerpt of the options that are the most relevant to character set subsetting:
 
 ```console
 --text=<text>
@@ -48,13 +48,13 @@ A more low-level solution is `hb-subset`, a utility of the HarfBuzz library:
 - See https://harfbuzz.github.io/install-harfbuzz.html for how to install the library.
   - If you’re on macOS, we recommend using Homebrew: https://formulae.brew.sh/formula/harfbuzz.
 
-For its command line documentation:
+For the command’s documentation:
 
 ```console
 hb-subset --help
 ```
 
-An excerpt of the options about character set subsetting:
+An excerpt of the options that are the most relevant to character set subsetting:
 
 ```console
   -t, --text=string                                                   Specify text to include in the subset. Use --text-=... to subtract codepoints from the current set.
